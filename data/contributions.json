@@ -1,22 +1,22 @@
 {
   "username": "moemairu",
-  "generated_at": "2026-11-29T15:39:59Z",
+  "generated_at": "2026-11-30T19:25:37Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
-  "total_contributions": 427,
-  "active_days": 170,
+  "total_contributions": 428,
+  "active_days": 171,
   "avg_per_active_day": 2.5,
   "current_streak": {
-    "length": 74,
+    "length": 75,
     "start": "2026-09-16",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 74,
+    "length": 75,
     "start": "2026-09-16",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
     "date": "2026-07-19",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-11",
-      "total": 34
+      "total": 35
     }
   ],
   "days": [
@@ -1535,6 +1535,10 @@
     },
     {
       "date": "2026-11-29",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
       "count": 0
     }
   ]
